@@ -15,7 +15,7 @@
 
 <a href="https://vansh287.github.io/portfolio/"><img src="https://img.shields.io/badge/portfolio-0b1220?style=for-the-badge&logo=githubpages&logoColor=38BDF8" alt="Portfolio"/></a>
 <a href="https://github.com/vansh287/HECKTOR2026-VisionII/blob/main/paper/HECKTOR_16.pdf"><img src="https://img.shields.io/badge/MICCAI%202026-paper-0e7490?style=for-the-badge" alt="MICCAI 2026 paper"/></a>
-<a href="https://www.linkedin.com/in/vansh-pandit-884046272/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/vanshpandit/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://scholar.google.com/citations?user=r351yLgAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-4285f4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
 <a href="mailto:vansh23@iisertvm.ac.in"><img src="https://img.shields.io/badge/Email-c0392b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
