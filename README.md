@@ -14,7 +14,7 @@
 <br/>
 
 <a href="https://vansh287.github.io/"><img src="https://img.shields.io/badge/portfolio-0b1220?style=for-the-badge&logo=githubpages&logoColor=38BDF8" alt="Portfolio"/></a>
-<a href="https://github.com/vansh287/HECKTOR2026-VisionII/blob/main/paper/HECKTOR_16.pdf"><img src="https://img.shields.io/badge/MICCAI%202026-paper-0e7490?style=for-the-badge" alt="MICCAI 2026 paper"/></a>
+<a href="https://papers.miccai.org/miccai-2026-sat/paper/HECKTOR_016.pdf"><img src="https://img.shields.io/badge/MICCAI%202026-paper-0e7490?style=for-the-badge" alt="MICCAI 2026 paper"/></a>
 <a href="https://www.linkedin.com/in/vanshpandit/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://scholar.google.com/citations?user=r351yLgAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-4285f4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
 <a href="mailto:vansh23@iisertvm.ac.in"><img src="https://img.shields.io/badge/Email-c0392b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -39,7 +39,7 @@ I work on computer vision and deep learning, mostly on how models learn visual r
 
 **Geometry Meets Metabolism: Interpretable Segmentation, Staging, and Prognosis in Head and Neck PET/CT**<br/>
 **V. Pandit**\*, O. I. Shah\*, V. Jakhetiya, B. N. Subudhi · MICCAI 2026 HECKTOR Challenge · \*equal contribution<br/>
-[Paper (PDF)](https://github.com/vansh287/HECKTOR2026-VisionII/blob/main/paper/HECKTOR_16.pdf) · [Code](https://github.com/vansh287/HECKTOR2026-VisionII)
+[Paper (PDF)](https://papers.miccai.org/miccai-2026-sat/paper/HECKTOR_016.pdf) · [Code](https://github.com/vansh287/HECKTOR2026-VisionII)
 
 One pipeline for head and neck cancer in FDG-PET/CT: tumour and lymph node segmentation, TN staging, and recurrence-free survival, chosen for stability across hospitals.
 
