@@ -29,7 +29,8 @@ I work on computer vision and deep learning, mostly on how models learn visual r
 
 - Medical imaging: multimodal PET/CT oncology with **IIT Jammu**, quantitative ultrasound radiomics in [QuantUS](https://github.com/QuantUS-OpenSource/QuantUS) with **TU Dresden**
 - Segmentation and anomaly detection in driving scenes, and reinforcement learning for autonomous navigation
-- Open to research internships and master's thesis positions
+- Master's thesis, phase 1: 2D-3D ultrasound tomography with **CREATIS**, Lyon (remote)
+- Open to research internships
 - **vansh23@iisertvm.ac.in** · [portfolio](https://vansh287.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=r351yLgAAAAJ)
 
 ---
