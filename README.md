@@ -57,6 +57,8 @@ One pipeline for head and neck cancer in FDG-PET/CT: tumour and lymph node segme
 
 <div align="center">
 
+<img src="https://komarev.com/ghpvc/?username=vansh287&base=400&style=for-the-badge&label=Profile+views&color=0e7490" alt="Profile views"/>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:0e7490,100:0b1220&height=120&section=footer" width="100%" alt=""/>
 
 </div>
